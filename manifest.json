@@ -1,0 +1,27 @@
+{
+  "name": "タイイクタイカイ｜体育大会の種目・出場者・得点集計",
+  "short_name": "タイイクタイカイ",
+  "description": "団：名前・色・入る学級（縦割りや学年別）。学級：名簿（貼りつけ）。種目：名前・時刻・形（団で競う／学年の学級で競う／個人の記録）・1〜○位の得点・学級あたりの出場人数・参加賞。出場者：学級×種目で名簿からえらぶ、1人あたりの種目数の上限、人",
+  "id": "/taiiku-taikai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#dc2626",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
